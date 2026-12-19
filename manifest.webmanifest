@@ -1,0 +1,12 @@
+{
+  "name": "YHNZ 華語 · Belajar Mandarin Taiwan",
+  "short_name": "YHNZ 華語",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf8f1",
+  "theme_color": "#e3002c",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

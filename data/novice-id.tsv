@@ -1,0 +1,395 @@
+id	indonesia	unit	emoji
+1001	aku, saya	salam	🙋
+1002	kamu	salam	👉
+1003	dia	salam	
+1004	kami, kita	salam	
+1005	kalian	salam	
+1006	mereka	salam	
+1007	Anda (sopan)	salam	
+1008	siapa	salam	❓
+1009	nama lengkap	salam	🪪
+1010	orang	keluarga	🧍
+1011	negara	salam	
+1012	Tiongkok	salam	
+1013	Amerika	salam	🇺🇸
+1014	Jepang	salam	🇯🇵
+1015	Taiwan	salam	🇹🇼
+1016	nama	salam	🪪
+1017	rumah, keluarga	rumah	🏠
+1018	telepon	rumah	☎️
+1019	waktu	waktu	⏰
+1020	jam (durasi)	waktu	⏳
+1021	sekarang	waktu	
+1022	tahun ini	waktu	
+1023	hari ini	waktu	📅
+1024	besok	waktu	
+1025	kemarin	waktu	
+1026	pagi	waktu	🌅
+1027	pagi (sebelum jam 12)	waktu	
+1028	siang	waktu	☀️
+1029	sore	waktu	
+1030	malam	waktu	🌙
+1031	satu	angka	1️⃣
+1032	dua	angka	2️⃣
+1033	tiga	angka	3️⃣
+1034	empat	angka	4️⃣
+1035	lima	angka	5️⃣
+1036	enam	angka	6️⃣
+1037	tujuh	angka	7️⃣
+1038	delapan	angka	8️⃣
+1039	sembilan	angka	9️⃣
+1040	sepuluh	angka	🔟
+1041	dua (untuk jumlah)	angka	
+1042	saat, ketika	waktu	
+1043	ratus	angka	💯
+1044	setengah	angka	
+1045	ribu	angka	
+1046	ayah	keluarga	👨
+1047	ibu	keluarga	👩
+1048	kakak laki-laki	keluarga	👦
+1049	adik laki-laki	keluarga	👶
+1050	kakak perempuan	keluarga	👧
+1051	adik perempuan	keluarga	👧
+1052	anak kecil	keluarga	🧒
+1053	(kata kepemilikan: punya)	kata	
+1054	ke- (urutan: ke-1, ke-2)	angka	
+1055	menit; sen	waktu	
+1056	jam (pukul); titik	waktu	🕐
+1057	(kata penggolong umum)	angka	
+1058	tahun (umur)	keluarga	🎂
+1059	tahun	waktu	
+1060	tinggal	rumah	🏡
+1061	datang	jalan	
+1062	adalah	salam	
+1063	bermarga	salam	
+1064	merasa	sifat	
+1065	suka	sifat	❤️
+1066	menelepon	rumah	📞
+1067	cantik, bagus	sifat	✨
+1068	tinggi	sifat	🦒
+1069	tua	sifat	👴
+1070	baik, bagus	salam	👍
+1071	sangat	kata	
+1072	benar-benar	kata	
+1073	komputer	rumah	💻
+1074	guru	sekolah	👩‍🏫
+1075	membeli	belanja	🛒
+1076	sibuk	sifat	
+1077	murid	sekolah	🧑‍🎓
+1078	universitas	sekolah	🎓
+1079	sekolah	sekolah	🏫
+1080	bahasa Mandarin	sekolah	
+1081	teman sekelas	sekolah	
+1082	huruf, karakter	sekolah	🔤
+1083	pena, alat tulis	sekolah	✏️
+1084	belajar	sekolah	
+1085	bertanya	sekolah	🙋
+1086	berbicara, berkata	sekolah	🗣️
+1087	menulis	sekolah	✍️
+1088	mendengar	sekolah	👂
+1089	benar	sekolah	✅
+1090	bisa, mampu	kata	
+1091	boleh	kata	
+1092	masuk kelas, mulai pelajaran	sekolah	🔔
+1093	tahu	kata	
+1094	televisi	rumah	📺
+1095	air	makan	💧
+1096	lama	waktu	
+1097	pagi; awal	waktu	
+1098	lagi	kata	
+1099	buku	sekolah	📖
+1100	film	kegiatan	🎬
+1101	dulu, sebelumnya	waktu	
+1102	nanti, sesudahnya	waktu	
+1103	berjalan, pergi	jalan	🚶
+1104	menunggu	jalan	⏳
+1105	melihat, membaca	kegiatan	👀
+1106	langsung, segera (penegas)	kata	
+1107	apa	salam	❓
+1108	teman	keluarga	🤝
+1109	barang	belanja	📦
+1110	(ajakan: yuk, ya)	kata	
+1111	(partikel tanya: bagaimana dengan...?)	kata	
+1112	(partikel tanya ya/tidak)	kata	
+1113	mencari	kegiatan	🔍
+1114	melakukan, membuat	kegiatan	
+1115	sampai jumpa	salam	👋
+1116	bagaimana	kata	
+1117	bernama, memanggil	salam	
+1118	terima kasih	salam	🙏
+1119	maaf	salam	🙇
+1120	permisi, numpang tanya	salam	
+1121	ini	kata	👇
+1122	itu	kata	👉
+1123	bus	jalan	🚌
+1124	mobil	jalan	🚗
+1125	sampai, tiba di	jalan	
+1126	pergi	jalan	
+1127	kembali, pulang	jalan	🔙
+1128	duduk; naik (kendaraan)	jalan	🪑
+1129	sini	jalan	📍
+1130	sana	jalan	
+1131	di mana	jalan	❓
+1132	menyetir mobil	jalan	🚗
+1133	uang	belanja	💰
+1134	berapa	belanja	
+1135	memberi; untuk	belanja	🎁
+1136	mahal	belanja	💎
+1137	murah	belanja	🏷️
+1138	besar	sifat	🐘
+1139	kecil	sifat	🐭
+1140	sulit	sifat	
+1141	mudah	sifat	
+1142	ada, punya	kata	
+1143	ingin; berpikir; rindu	kata	💭
+1144	berapa (jumlah kecil)	angka	
+1145	(satuan uang: dolar)	belanja	💵
+1146	(penggolong orang, sopan)	angka	
+1147	nasi, makanan	makan	🍚
+1148	makan	makan	🍽️
+1149	tolong, silakan; mentraktir	salam	
+1150	juga	kata	
+1151	tidak	kata	🚫
+1152	tidak (untuk lampau/punya)	kata	
+1153	semua	kata	
+1154	hanya	kata	
+1155	tetapi	kata	
+1156	atau (dalam tanya); tetap	kata	
+1157	(penanda selesai/perubahan)	kata	
+1158	(penanda cara: ...dengan...)	kata	
+1159	pernah	kata	
+1160	tidak ada; belum	kata	
+2001	laki-laki	keluarga	👨
+2002	perempuan	keluarga	👩
+2003	anak	keluarga	🧒
+2004	nona, Mbak	keluarga	
+2005	tuan, Pak; suami	keluarga	
+2006	nyonya, Bu; istri	keluarga	
+2007	anak perempuan	keluarga	👧
+2008	anak laki-laki	keluarga	👦
+2009	semua orang	keluarga	👨‍👩‍👧‍👦
+2010	jalan	jalan	🛣️
+2011	ponsel, HP	rumah	📱
+2012	tahun depan	waktu	
+2013	tahun lalu	waktu	
+2014	ulang tahun	waktu	🎂
+2015	bulan	waktu	🗓️
+2016	hari, tanggal; matahari	waktu	
+2017	minggu (pekan)	waktu	
+2018	hari Minggu	waktu	
+2019	hari Minggu	waktu	
+2020	akhir pekan	waktu	
+2021	tanggal; nomor	waktu	
+2022	hari	waktu	
+2023	dari	jalan	
+2024	di; sedang	jalan	
+2025	cinta, sayang	sifat	💕
+2026	bahagia, gembira	sifat	😄
+2027	terlalu	kata	
+2028	taman	jalan	🌳
+2029	negara	salam	
+2030	menit	waktu	
+2031	anggota keluarga	keluarga	👪
+2032	gemuk	sifat	
+2033	pendek (orang)	sifat	
+2034	kurus	sifat	
+2035	sepuluh ribu	angka	
+2036	jam (durasi)	waktu	
+2037	malam; terlambat	waktu	
+2038	kemarin lusa	waktu	
+2039	lusa	waktu	
+2040	dua tahun lalu	waktu	
+2041	dua tahun lagi	waktu	
+2042	diri sendiri	kata	
+2043	ia (benda/hewan)	kata	
+2044	mereka (benda/hewan)	kata	
+2045	paling	kata	
+2046	takut	sifat	😨
+2047	indah	sifat	
+2048	seharusnya	kata	
+2049	sungguh-sungguh	kata	
+2050	pekerjaan; bekerja	kegiatan	💼
+2051	dokter	tubuh	🧑‍⚕️
+2052	sedikit	kata	
+2053	beberapa	kata	
+2054	(penggolong buku)	sekolah	📚
+2055	(penggolong benda pipih: kertas, meja)	sekolah	
+2056	bahasa Inggris	sekolah	
+2057	kertas	sekolah	📄
+2058	pertanyaan, masalah	sekolah	
+2059	arti, makna	sekolah	
+2060	restoran	makan	🍴
+2061	menggambar; gambar	sekolah	🎨
+2062	membaca	sekolah	
+2063	bisa (keterampilan); akan	kata	
+2064	mengapa	kata	❓
+2065	selesai pelajaran, pulang kelas	sekolah	🔔
+2066	berbicara	sekolah	
+2067	ujian	sekolah	📝
+2068	mengerti	sekolah	💡
+2069	membaca keras, belajar di	sekolah	
+2070	pelajaran	sekolah	
+2071	mengajar	sekolah	
+2072	memberi tahu	kata	
+2073	salah	sekolah	❌
+2074	pintu masuk, depan pintu	rumah	🚪
+2075	(penggolong pensil, pena)	sekolah	
+2076	sapi	cuaca	🐄
+2077	babi	cuaca	🐖
+2078	hujan	cuaca	🌧️
+2079	udara	cuaca	
+2080	PR, pekerjaan rumah	sekolah	📒
+2081	ruang kelas	sekolah	🏫
+2082	kalimat	sekolah	
+2083	istirahat	kegiatan	😌
+2084	sangat sekali	kata	
+2085	rumah, bangunan	rumah	🏠
+2086	kamar	rumah	🛏️
+2087	lantai (tingkat)	rumah	🏢
+2088	pintu	rumah	🚪
+2089	meja	rumah	
+2090	kursi	rumah	🪑
+2091	tempat tidur	rumah	🛏️
+2092	membuka; menyetir	rumah	
+2093	rendah	sifat	
+2094	lumayan bagus	sifat	👌
+2095	cuaca	cuaca	🌤️
+2096	dingin	cuaca	🥶
+2097	panas	cuaca	🥵
+2098	turun hujan	cuaca	☔
+2099	angin	cuaca	💨
+2100	gunung	cuaca	⛰️
+2101	bunga	cuaca	🌸
+2102	ikan	makan	🐟
+2103	ayam	makan	🐔
+2104	kopi	makan	☕
+2105	teh	makan	🍵
+2106	memakai, menggunakan	kegiatan	
+2107	memakai (baju)	belanja	👕
+2108	bangun tidur	kegiatan	⏰
+2109	praktis, nyaman	sifat	
+2110	tidur	kegiatan	😴
+2111	bangun, berdiri	kegiatan	
+2112	dulu, lebih dulu	kata	
+2113	sering	kata	
+2114	setiap	kata	
+2115	memukul; bermain (bola)	kegiatan	
+2116	bermain	kegiatan	🧸
+2117	olahraga	kegiatan	🏃
+2118	berjalan kaki	kegiatan	🚶
+2119	bernyanyi	kegiatan	🎤
+2120	melompat	kegiatan	🤸
+2121	masih; juga	kata	
+2122	menyanyi	kegiatan	🎵
+2123	lagu	kegiatan	🎶
+2124	menari	kegiatan	💃
+2125	lagi, juga	kata	
+2126	bola	kegiatan	⚽
+2127	memperkenalkan	salam	
+2128	tidak apa-apa	salam	🙂
+2129	urusan, hal	kata	
+2130	bagaimana (caranya)	kata	
+2131	yang mana	kata	
+2132	di dalam	jalan	
+2133	atas	jalan	⬆️
+2134	bawah	jalan	⬇️
+2135	luar	jalan	
+2136	luar	jalan	
+2137	depan	jalan	
+2138	belakang	jalan	
+2139	kiri	jalan	⬅️
+2140	kanan	jalan	➡️
+2141	samping	jalan	
+2142	dalam	jalan	
+2143	tengah	jalan	
+2144	tempat	jalan	📍
+2145	dekat sini, sekitar	jalan	
+2146	membawa	jalan	
+2147	mengambil, memegang	kegiatan	
+2148	berdiri	kegiatan	🧍
+2149	cepat	sifat	🐇
+2150	lambat	sifat	🐢
+2151	taksi	jalan	🚕
+2152	kereta	jalan	🚆
+2153	pesawat	jalan	✈️
+2154	(penggolong kendaraan)	jalan	
+2155	keluar	jalan	
+2156	masuk	jalan	
+2157	luar negeri	salam	🌏
+2158	tangan	tubuh	✋
+2159	kaki	tubuh	🦶
+2160	badan	tubuh	
+2161	mata	tubuh	👁️
+2162	hidung	tubuh	👃
+2163	obat	tubuh	💊
+2164	capek	tubuh	😩
+2165	kepala	tubuh	🙆
+2166	telinga	tubuh	👂
+2167	masuk angin, flu	tubuh	🤧
+2168	sakit, jatuh sakit	tubuh	🤒
+2169	lapar	makan	😋
+2170	sakit (nyeri)	tubuh	🤕
+2171	mulut	tubuh	👄
+2172	penyakit	tubuh	
+2173	berobat ke dokter	tubuh	🏥
+2174	dolar (satuan uang)	belanja	
+2175	sepatu	belanja	👟
+2176	baju	belanja	👕
+2177	dibanding	belanja	
+2178	mau; perlu	belanja	
+2179	panjang	sifat	
+2180	baru	sifat	
+2181	sama	sifat	
+2182	bertemu, melihat	kegiatan	
+2183	melihat (terlihat)	kegiatan	
+2184	mendengar (terdengar)	kegiatan	
+2185	toko	belanja	🏪
+2186	pendek	sifat	
+2187	kenyang	makan	
+2188	lama, bekas	sifat	
+2189	mirip	sifat	
+2190	semuanya, total	belanja	
+2191	cukup	belanja	
+2192	sumpit	makan	🥢
+2193	agak, sedikit	kata	
+2194	(penggolong baju, urusan)	belanja	
+2195	gelas (penggolong)	makan	
+2196	gelas, cangkir	makan	🥛
+2197	sayur, masakan	makan	🥬
+2198	daging	makan	🥩
+2199	minuman keras	makan	
+2200	minum	makan	🥤
+2201	sedikit	belanja	
+2202	banyak	belanja	
+2203	jajanan, makanan kecil	makan	🍢
+2204	susu	makan	🥛
+2205	telur	makan	🥚
+2206	pangsit	makan	🥟
+2207	mi	makan	🍜
+2208	sup	makan	🍲
+2209	bakpao	makan	🥟
+2210	kue	makan	🎂
+2211	roti	makan	🍞
+2212	buah	makan	🍎
+2213	pisang	makan	🍌
+2214	makanan	makan	
+2215	minuman	makan	🧃
+2216	jus buah	makan	🧃
+2217	manis	makan	🍬
+2218	menu	makan	📋
+2219	cokelat	makan	🍫
+2220	mangkuk	makan	🥣
+2221	es	makan	🧊
+2222	bersama	kata	
+2223	karena	kata	
+2224	dan	kata	
+2225	jadi, maka	kata	
+2226	dengan, dan	kata	
+2227	pasti	kata	
+2228	mungkin	kata	
+2229	sisi, pinggir	jalan	
+2230	jangan	kata	✋
+2231	segera	kata	
+2232	lalu, kemudian	kata	
+2233	harus	kata	
+2234	(sedang, dalam keadaan)	kata	
